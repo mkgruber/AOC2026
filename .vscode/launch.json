@@ -1,0 +1,35 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ReSharper: .NET Framework Attach",
+            "type": "msclr",
+            "request": "attach",
+            "processId": "${command:resharper.debugger.pickProcess.msclr}"
+        },
+        {
+            "name": "ReSharper: Launch .NET Project",
+            "type": "dotnet",
+            "request": "launch"
+        },
+        {
+            "name": "C#: Day01 [Day01]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "/home/capy/DEV/AOC2026/Day01/Day01.csproj",
+            "launchProfileName": "Day01",
+            "launchConfigurationId": "Day01"
+        },
+        {
+            "name": "C#: Day02 [Day02]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/Day02/Day02.csproj",
+            "launchProfileName": "Day02",
+            "launchConfigurationId": "Day02"
+        }
+    ]
+}
