@@ -3,21 +3,21 @@
 var lines = File.ReadAllLines("/home/capy/DEV/AOC2026/day03.input");
 var squares = 0;
 
-for (int i = 0; i < lines.Count() - 1; i++)
+for (var i = 0; i < lines.Count() - 1; i++)
 {
-    for(int j = 0; j < lines[i].Length - 1; j++)
+    for (var j = 0; j < lines[i].Length - 1; j++)
     {
         if (lines[i][j] == '#')
         {
-            for(int k = j + 1; k < lines[i].Length; k++)
+            for (var k = j + 1; k < lines[i].Length; k++)
             {
-                if(lines[i][k] == '#')//potential square
+                if (lines[i][k] == '#')//potential square
                 {
                     var setoff = k - j;
 
                     if (i + setoff < lines.Count())
                     {
-                        if(lines[i+setoff][j+setoff] == '#' && lines[i+setoff][j] == '#')
+                        if (lines[i + setoff][j + setoff] == '#' && lines[i + setoff][j] == '#')
                             squares++;
                     }
                 }
@@ -30,28 +30,28 @@ System.Console.WriteLine($"Part 1: {squares}");
 
 
 //Part 2
-for (int i = 0; i < lines.Count() - 1; i++)
+for (var i = 0; i < lines.Count() - 1; i++)
 {
-    for(int j = 0; j < lines[i].Length - 1; j++)
+    for (var j = 0; j < lines[i].Length - 1; j++)
     {
         if (lines[i][j] == '#')
         {
-            for(int k = i + 1; k < lines.Count(); k++)
+            for (var k = i + 1; k < lines.Count(); k++)
             {
-                for(int l = j + 1; l < lines[i].Length; l++)
+                for (var l = j + 1; l < lines[i].Length; l++)
                 {
-                    if(lines[k][l] == '#')//potential square
+                    if (lines[k][l] == '#')//potential square
                     {
                         var setoffRow = k - i;
                         var setoffCol = l - j;
 
-                        var (thirdPointRow, thirdPointCol) = (i+setoffCol, j-setoffRow);
-                        var (fourthPointRow, fourthPointCol) = (i+setoffCol+setoffRow, j+setoffCol-setoffRow);
+                        var (thirdPointRow, thirdPointCol) = (i + setoffCol, j - setoffRow);
+                        var (fourthPointRow, fourthPointCol) = (i + setoffCol + setoffRow, j + setoffCol - setoffRow);
 
-                        if(fourthPointRow < lines.Count() && thirdPointRow < lines.Count()
+                        if (fourthPointRow < lines.Count() && thirdPointRow < lines.Count()
                             && thirdPointCol >= 0 && fourthPointCol >= 0)
                         {
-                            if(lines[thirdPointRow][thirdPointCol] == '#'
+                            if (lines[thirdPointRow][thirdPointCol] == '#'
                             && lines[fourthPointRow][fourthPointCol] == '#')
                                 squares++;
                         }
