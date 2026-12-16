@@ -46,6 +46,14 @@
             "projectPath": "${workspaceFolder}/Day04/Day04.csproj",
             "launchProfileName": "Day04",
             "launchConfigurationId": "Day04"
+        },
+        {
+            "name": "C#: Day05 [Day05]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/Day05/Day05.csproj",
+            "launchProfileName": "Day05",
+            "launchConfigurationId": "Day05"
         }
     ]
 }
